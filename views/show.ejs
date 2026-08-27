@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylecss/style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    
+</head>
+<body>
+ 
+    <div class="w-7xl  m-h-screen mx-auto mt-5 ">
+        
+        <div class="flex items-center justify-between">
+            <a href="/" class="text-blue-400 text-md ">go back</a>
+         <button id="deleteBtn" class="bg-red-600 text-sm text-white active:scale-95 cursor-pointer rounded-xl px-2 py-1 hover:bg-red-700" href="/delete/<%=filename%>">Delete</button>
+        </div>
+    
+       
+
+
+
+          <div  class="w-full bg-gray-100 px-2 py-4 mt-5 rounded-xl shadow-xl hover:bg-gray-200  hover:-translate-y-1 hover:scale-100 hover:bg-gray-200  transition delay-150 duration-300 ease-in-out ">
+         
+            <h1 class=" font-blod text-xl text-center text-black"> <%=filename%> </h1>
+
+    
+                  <p class="text-gray-500 text-center mt-5"><%=fileData %></p>
+ 
+     
+
+ 
+    </div>
+
+    </div>
+     
+    
+    <script src="/javascript/index.js"></script>
+</body>
+</html>
